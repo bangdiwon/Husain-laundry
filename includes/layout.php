@@ -62,6 +62,7 @@ function head($judul, $peran = null, $mode = false) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="YrGcqvxTmN4F7cfXf2AmHUcUAWYiNV7O6waSr5tW1Oc" />
   <title><?= e($judul) ?> - Husain Laundry</title>
 
   <link rel="stylesheet"

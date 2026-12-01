@@ -64,6 +64,6 @@ define('URL_SITUS', getenv('URL_SITUS')
 
 // Identitas usaha (tampil di struk dan laporan)
 const NAMA_USAHA   = 'Husain Laundry';
-const ALAMAT_USAHA = 'Jl. Contoh No. 1, Jakarta';
-const TELP_USAHA   = '0812-3456-7890';
-const JAM_BUKA     = 'Setiap hari, 08.00 - 20.00';   // ubah sesuai jam buka sebenarnya
+const ALAMAT_USAHA = 'Jl Tanah Kusir II No. 10 RT 10 RW 09 Kebayoran Lama, Jakarta Selatan, DKI Jakarta 12260';
+const TELP_USAHA   = '0853-2505-0687';
+const JAM_BUKA     = 'Setiap hari, 08.00 - 21.00';   // ubah sesuai jam buka sebenarnya

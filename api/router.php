@@ -9,6 +9,23 @@ if ($route === '') {
 } else {
     $pathOnly = strtok($route, '?');
 
+    // Layani sitemap.xml untuk Google Search Console
+    if ($pathOnly === 'sitemap.xml') {
+        if (ob_get_level() > 0) {
+            ob_end_clean();
+        }
+        header('Content-Type: application/xml; charset=utf-8');
+        echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+        echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+        echo '  <url>' . "\n";
+        echo '    <loc>https://husain-laundry.vercel.app/</loc>' . "\n";
+        echo '    <lastmod>2026-12-01</lastmod>' . "\n";
+        echo '    <priority>1.0</priority>' . "\n";
+        echo '  </url>' . "\n";
+        echo '</urlset>';
+        exit;
+    }
+
     // Keamanan: tolak path berbahaya dan file internal (tidak boleh dibuka langsung lewat URL)
     $terlarang = strpos($pathOnly, '..') !== false
               || preg_match('#(^|/)\.#', $pathOnly)
